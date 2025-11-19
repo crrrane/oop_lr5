@@ -1,0 +1,1 @@
+/usr/local/bin/c++ CMakeFiles/demo.dir/block_memory_resource.cpp.o CMakeFiles/demo.dir/main.cpp.o -o demo 

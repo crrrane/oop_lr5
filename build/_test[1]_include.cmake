@@ -1,0 +1,5 @@
+if(EXISTS "/workspaces/oop5/build/_test[1]_tests.cmake")
+  include("/workspaces/oop5/build/_test[1]_tests.cmake")
+else()
+  add_test(_test_NOT_BUILT _test_NOT_BUILT)
+endif()

@@ -1,0 +1,1 @@
+/usr/local/bin/c++ CMakeFiles/_test.dir/_test.cpp.o CMakeFiles/_test.dir/block_memory_resource.cpp.o -o _test  lib/libgtest_main.a lib/libgtest.a 
